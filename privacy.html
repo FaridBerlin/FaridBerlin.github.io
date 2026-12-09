@@ -78,7 +78,7 @@
         <h1>TimeXL</h1>
         <p class="subtitle">Privacy Policy</p>
 
-        <p><strong>Last updated:</strong> September 13, 2026</p>
+        <p><strong>Last updated:</strong> December 9, 2026</p>
 
         <p>TimeXL is a stopwatch, timer, and clock app for Android. This policy explains what data the app accesses and why.</p>
 
@@ -86,17 +86,15 @@
 
         <h2>Data Collection</h2>
         <p>TimeXL does <strong>not</strong> collect, store, or transmit any personal data. There is no analytics, no ad tracking, and no account system. TimeXL does not request the Android <code>INTERNET</code> permission at all, so it cannot send anything anywhere &mdash; your timers, laps and settings never leave your device.</p>
-        <p>One thing is worth spelling out: the Voice Start feature hands microphone audio to your device&rsquo;s own speech recognition service, which may process it off your device. That service is part of Android, not part of TimeXL. See <strong>Microphone</strong> below.</p>
+        <p>This includes voice control: speech is recognised entirely on your device, by a speech model built into the app. See <strong>Microphone</strong> below.</p>
 
         <h2>Permissions Used</h2>
         <ul>
             <li>
                 <strong>Microphone</strong> <span class="badge">RECORD_AUDIO</span><br>
-                Used only while the voice panel is open. You open that panel by tapping the microphone icon, and it closes by itself after a few seconds whether or not anything was heard. There is no wake word and no background listening; the microphone is inactive at all other times.
+                Used for voice control. While the Stopwatch or Timer is on screen and voice control is on, the microphone listens for a few command words (such as &ldquo;start&rdquo;, &ldquo;stop&rdquo;, &ldquo;lap&rdquo;). Recognition runs entirely on your device, using a speech model built into the app. <strong>No audio is recorded, stored, uploaded or sent anywhere</strong>, and TimeXL has no internet access.
                 <br><br>
-                To turn speech into text, TimeXL passes the audio to your device&rsquo;s speech recognition service &mdash; on most Android phones this is the Google app. <strong>TimeXL itself never records, stores, or uploads the audio</strong>, and could not upload it even if it tried, having no network permission. All TimeXL receives back is a microphone level for the on-screen meter and the recognised words, which it compares against its start-word list (&ldquo;Start&rdquo;, &ldquo;Vamos&rdquo;, &ldquo;Move&rdquo;, &ldquo;Yalla&rdquo;, plus any custom word you add) and then discards.
-                <br><br>
-                Whether that service recognises the speech on your device or on its own servers is determined by the service and your device settings, not by TimeXL. For how the audio is handled once it is passed on, refer to the privacy policy of your device&rsquo;s speech recognition provider.
+                The microphone turns off as soon as you leave the app, lock the phone, or switch to the Clock or Settings. You can turn voice control off at any time with the mic button or in Settings.
             </li>
             <li>
                 <strong>Notifications</strong> <span class="badge">POST_NOTIFICATIONS</span><br>
@@ -110,7 +108,7 @@
 
         <h2>Third Parties</h2>
         <p>TimeXL has no analytics, no advertising, and no backend of its own. Nothing is sent to the developer, and no data is sold or shared for advertising.</p>
-        <p>The one component outside TimeXL that it hands anything to is your device&rsquo;s speech recognition service, and only while the voice panel is open (see <strong>Microphone</strong>). That service ships with your device and is governed by its own provider&rsquo;s privacy policy.</p>
+        <p>Voice commands are recognised inside TimeXL, on your device, so no audio is passed to any other app or service. The optional spoken replies (such as &ldquo;Stopwatch started&rdquo;) are read out by your device&rsquo;s own text-to-speech engine; TimeXL gives it only that short reply text. Spoken replies can be turned off in Settings.</p>
 
         <h2>Children</h2>
         <p>TimeXL does not knowingly collect data from anyone, including children, because it does not collect data at all.</p>
