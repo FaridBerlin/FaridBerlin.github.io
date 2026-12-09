@@ -94,7 +94,9 @@
                 <strong>Microphone</strong> <span class="badge">RECORD_AUDIO</span><br>
                 Used for voice control. While the Stopwatch or Timer is on screen and voice control is on, the microphone listens for a few command words (such as &ldquo;start&rdquo;, &ldquo;stop&rdquo;, &ldquo;lap&rdquo;). Recognition runs entirely on your device, using a speech model built into the app. <strong>No audio is recorded, stored, uploaded or sent anywhere</strong>, and TimeXL has no internet access.
                 <br><br>
-                The microphone turns off as soon as you leave the app, lock the phone, or switch to the Clock or Settings. You can turn voice control off at any time with the mic button or in Settings.
+                The microphone turns off as soon as you leave the app, lock the phone, or switch to the Clock or Settings. <strong>TimeXL never listens in the background.</strong> While it is listening, Android shows its own microphone indicator in the status bar, so you can always see when the mic is in use.
+                <br><br>
+                Android asks for your permission the first time. You can turn voice control off at any time with the mic button or in Settings, or take the permission away in your phone&rsquo;s Settings &rsaquo; Apps &rsaquo; TimeXL &rsaquo; Permissions. Everything else in the app works without it.
             </li>
             <li>
                 <strong>Notifications</strong> <span class="badge">POST_NOTIFICATIONS</span><br>
@@ -104,11 +106,15 @@
                 <strong>Foreground Service</strong> <span class="badge">FOREGROUND_SERVICE</span><br>
                 Used to keep the stopwatch and timer running accurately when the app is in the background (e.g. while you switch to another app). This does not access any data beyond the timer itself.
             </li>
+            <li>
+                <strong>Alarms, wake lock and restart</strong> <span class="badge">USE_EXACT_ALARM</span> <span class="badge">WAKE_LOCK</span> <span class="badge">RECEIVE_BOOT_COMPLETED</span><br>
+                Used so a countdown goes off at exactly the right moment, even if the screen is off or the phone was restarted while it was running. These only schedule and sound your timer; they do not access any data.
+            </li>
         </ul>
 
         <h2>Third Parties</h2>
         <p>TimeXL has no analytics, no advertising, and no backend of its own. Nothing is sent to the developer, and no data is sold or shared for advertising.</p>
-        <p>Voice commands are recognised inside TimeXL, on your device, so no audio is passed to any other app or service. The optional spoken replies (such as &ldquo;Stopwatch started&rdquo;) are read out by your device&rsquo;s own text-to-speech engine; TimeXL gives it only that short reply text. Spoken replies can be turned off in Settings.</p>
+        <p>Voice commands are recognised inside TimeXL, on your device, so no audio is passed to any other app or service. The optional spoken replies (such as &ldquo;Stopwatch started&rdquo;) are read out by your device&rsquo;s own text-to-speech engine; TimeXL gives it only that short reply text, and asks for an offline voice wherever your phone has one. Spoken replies can be turned off in Settings.</p>
 
         <h2>Children</h2>
         <p>TimeXL does not knowingly collect data from anyone, including children, because it does not collect data at all.</p>
